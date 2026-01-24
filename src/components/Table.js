@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-let arr = [1,2,3,4,5]
+let arr = [1,2,3,4,5,6]
 const Table = ()=>{
 
   const [id, setId] = useState([])
@@ -23,6 +23,7 @@ const Table = ()=>{
         <input type="text"
         onChange={()=> itemStored(index+1)} 
         placeholder="Enter your input"/>
+        <input type="text" placeholder="enter your name"/>
         </td>
       </tr>)
     })}
